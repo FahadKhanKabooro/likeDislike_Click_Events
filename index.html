@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Like/Dislike💖</title>
+  </head>
+  <body>
+    <button id="likeBtn">🤍 Like</button>
+  </body>
+  <script>
+    const likeBtn = document.getElementById("likeBtn");
+
+    likeBtn.addEventListener("click", () => {
+      if (likeBtn.textContent === "🤍 Like") {
+        likeBtn.textContent = "❤️ Liked";
+      } else {
+        likeBtn.textContent = "🤍 Like";
+      }
+    });
+  </script>
+</html>
